@@ -1,16 +1,16 @@
 #include <iostream>
 
-int printDouble(int x)
+int add(int x, int y)
 {
-    return x * 2;
+    return x + y;
 }
 
 int main()
 {
-    std::cout << "Enter an integer: ";
-    int num{};
-    std::cin >> num;
-    std::cout << printDouble(num) << '\n';
+    int a{5};
+    int b{6};
 
+    std::cout << add(a, b) << "\n";
 
+    return 0;
 }
